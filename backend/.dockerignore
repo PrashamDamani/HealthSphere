@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+__pycache__
+.pytest_cache
+.venv
+*.pyc
+*.db
+*.sqlite*
+*.log
+storage
+logs
+backups
+postgresql-*-windows-x64.exe
